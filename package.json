@@ -1,0 +1,24 @@
+{
+  "name": "desafios-logica-programacao",
+  "version": "1.0.0",
+  "description": "",
+  "main": "desafio1.js → mdc.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Nicole-Grecchi/desafios-logica-programacao.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Nicole-Grecchi/desafios-logica-programacao/issues"
+  },
+  "homepage": "https://github.com/Nicole-Grecchi/desafios-logica-programacao#readme",
+  "devDependencies": {
+    "jest": "^30.4.2"
+  }
+}

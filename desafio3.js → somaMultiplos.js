@@ -11,3 +11,4 @@ function somaMultiplos() {
 }
 
 console.log('Soma dos múltiplos:', somaMultiplos());
+module.exports = somaMultiplos;

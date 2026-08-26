@@ -7,5 +7,5 @@ function calcularMDC(numero1, numero2) {
 
     return numero1;
 }
-
 console.log('MDC:', calcularMDC(12, 18));
+module.exports = calcularMDC;
